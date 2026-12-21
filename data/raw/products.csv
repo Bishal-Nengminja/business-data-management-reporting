@@ -1,0 +1,201 @@
+product_id,product_name,category,unit_price,supplier_id,status
+PROD0001,Product 1,Electronics,5800.65,SUP0091,Active
+PROD0002,Product 2,Electronics,12902.49,SUP0043,Inactive
+PROD0003,Product 3,Accessories,5434.5,SUP0086,Active
+PROD0004,Product 4,Accessories,6150.63,SUP0093,Inactive
+PROD0005,Product 5,Office Supplies,2448.71,SUP0053,Inactive
+PROD0006,Product 6,Accessories,10336.45,SUP0046,Active
+PROD0007,Product 7,Electronics,1609.26,SUP0087,Inactive
+PROD0008,Product 8,Office Supplies,4870.59,SUP0014,Inactive
+PROD0009,Product 9,Accessories,4668.85,SUP0018,Inactive
+PROD0010,Product 10,Electronics,11133.96,SUP0032,Active
+PROD0011,Product 11,Electronics,24228.01,SUP0007,Active
+PROD0012,Product 12,Accessories,12192.46,SUP0022,Active
+PROD0013,Product 13,Electronics,4199.46,SUP0052,Active
+PROD0014,Product 14,Furniture,23170.3,SUP0050,Inactive
+PROD0015,Product 15,Accessories,17445.13,SUP0037,Inactive
+PROD0016,Product 16,Office Supplies,7488.02,SUP0020,Active
+PROD0017,Product 17,Electronics,18724.59,SUP0075,Active
+PROD0018,Product 18,Accessories,12620.97,SUP0007,Active
+PROD0019,Product 19,Electronics,21298.43,SUP0008,Active
+PROD0020,Product 20,Electronics,16912.79,SUP0077,Active
+PROD0021,Product 21,Electronics,23545.74,SUP0052,Active
+PROD0022,Product 22,Electronics,15522.6,SUP0075,Inactive
+PROD0023,Product 23,Furniture,23374.19,SUP0085,Active
+PROD0024,Product 24,Furniture,6043.28,SUP0086,Inactive
+PROD0025,Product 25,Furniture,11484.89,SUP0017,Active
+PROD0026,Product 26,Accessories,15566.87,SUP0002,Active
+PROD0027,Product 27,Office Supplies,12696.53,SUP0010,Active
+PROD0028,Product 28,Electronics,21993.83,SUP0045,Inactive
+PROD0029,Product 29,Office Supplies,11010.8,SUP0037,Inactive
+PROD0030,Product 30,Electronics,16729.79,SUP0079,Inactive
+PROD0031,Product 31,Electronics,23479.36,SUP0085,Active
+PROD0032,Product 32,Electronics,22253.85,SUP0034,Active
+PROD0033,Product 33,Furniture,15160.26,SUP0035,Inactive
+PROD0034,Product 34,Furniture,12684.69,SUP0027,Inactive
+PROD0035,Product 35,Electronics,15893.68,SUP0007,Inactive
+PROD0036,Product 36,Electronics,8405.56,SUP0006,Active
+PROD0037,Product 37,Furniture,4123.39,SUP0082,Inactive
+PROD0038,Product 38,Accessories,14066.58,SUP0071,Active
+PROD0039,Product 39,Office Supplies,13685.2,SUP0010,Inactive
+PROD0040,Product 40,Office Supplies,10801.69,SUP0075,Active
+PROD0041,Product 41,Furniture,22484.64,SUP0040,Active
+PROD0042,Product 42,Office Supplies,17083.46,SUP0046,Active
+PROD0043,Product 43,Accessories,24348.54,SUP0046,Active
+PROD0044,Product 44,Office Supplies,24407.53,SUP0031,Active
+PROD0045,Product 45,Electronics,4566.08,SUP0053,Inactive
+PROD0046,Product 46,Office Supplies,6743.46,SUP0053,Active
+PROD0047,Product 47,Electronics,21478.97,SUP0049,Active
+PROD0048,Product 48,Accessories,8806.49,SUP0026,Active
+PROD0049,Product 49,Electronics,16534.83,SUP0029,Inactive
+PROD0050,Product 50,Furniture,21622.39,SUP0043,Inactive
+PROD0051,Product 51,Accessories,17020.0,SUP0045,Inactive
+PROD0052,Product 52,Electronics,21938.26,SUP0004,Inactive
+PROD0053,Product 53,Furniture,1052.6,SUP0023,Inactive
+PROD0054,Product 54,Furniture,10966.21,SUP0045,Active
+PROD0055,Product 55,Office Supplies,6442.59,SUP0050,Inactive
+PROD0056,Product 56,Office Supplies,9169.11,SUP0001,Active
+PROD0057,Product 57,Furniture,15616.57,SUP0086,Active
+PROD0058,Product 58,Furniture,12727.35,SUP0093,Inactive
+PROD0059,Product 59,Accessories,17460.49,SUP0042,Active
+PROD0060,Product 60,Accessories,16656.74,SUP0025,Inactive
+PROD0061,Product 61,Office Supplies,15426.32,SUP0087,Inactive
+PROD0062,Product 62,Electronics,7666.49,SUP0052,Active
+PROD0063,Product 63,Furniture,11678.21,SUP0056,Inactive
+PROD0064,Product 64,Office Supplies,12828.23,SUP0087,Active
+PROD0065,Product 65,Electronics,7166.28,SUP0085,Inactive
+PROD0066,Product 66,Office Supplies,16852.61,SUP0012,Active
+PROD0067,Product 67,Office Supplies,708.19,SUP0026,Active
+PROD0068,Product 68,Electronics,11439.86,SUP0061,Active
+PROD0069,Product 69,Accessories,12409.99,SUP0092,Active
+PROD0070,Product 70,Electronics,22327.23,SUP0019,Active
+PROD0071,Product 71,Accessories,5549.14,SUP0100,Inactive
+PROD0072,Product 72,Office Supplies,22945.0,SUP0007,Active
+PROD0073,Product 73,Office Supplies,20055.27,SUP0059,Inactive
+PROD0074,Product 74,Accessories,15355.04,SUP0097,Inactive
+PROD0075,Product 75,Accessories,22440.48,SUP0071,Inactive
+PROD0076,Product 76,Furniture,18819.24,SUP0058,Inactive
+PROD0077,Product 77,Accessories,15706.04,SUP0099,Inactive
+PROD0078,Product 78,Electronics,17867.27,SUP0057,Active
+PROD0079,Product 79,Furniture,8060.77,SUP0035,Active
+PROD0080,Product 80,Office Supplies,5858.41,SUP0018,Active
+PROD0081,Product 81,Office Supplies,1699.3,SUP0091,Inactive
+PROD0082,Product 82,Accessories,10452.78,SUP0043,Active
+PROD0083,Product 83,Accessories,22630.48,SUP0054,Active
+PROD0084,Product 84,Accessories,11976.8,SUP0098,Inactive
+PROD0085,Product 85,Accessories,21350.85,SUP0039,Inactive
+PROD0086,Product 86,Office Supplies,12256.91,SUP0069,Inactive
+PROD0087,Product 87,Accessories,822.72,SUP0056,Inactive
+PROD0088,Product 88,Accessories,18132.12,SUP0086,Inactive
+PROD0089,Product 89,Electronics,22682.53,SUP0017,Active
+PROD0090,Product 90,Accessories,3478.92,SUP0011,Inactive
+PROD0091,Product 91,Electronics,6577.89,SUP0024,Inactive
+PROD0092,Product 92,Accessories,8238.46,SUP0028,Inactive
+PROD0093,Product 93,Accessories,6381.56,SUP0036,Active
+PROD0094,Product 94,Electronics,18750.7,SUP0061,Active
+PROD0095,Product 95,Office Supplies,16288.59,SUP0045,Active
+PROD0096,Product 96,Electronics,23745.33,SUP0097,Active
+PROD0097,Product 97,Office Supplies,6039.77,SUP0003,Inactive
+PROD0098,Product 98,Electronics,14142.84,SUP0086,Active
+PROD0099,Product 99,Furniture,19195.76,SUP0060,Active
+PROD0100,Product 100,Electronics,19467.02,SUP0078,Active
+PROD0101,Product 101,Electronics,14509.25,SUP0040,Inactive
+PROD0102,Product 102,Accessories,9976.7,SUP0074,Active
+PROD0103,Product 103,Office Supplies,2637.34,SUP0010,Inactive
+PROD0104,Product 104,Electronics,19926.06,SUP0088,Active
+PROD0105,Product 105,Accessories,16571.88,SUP0045,Active
+PROD0106,Product 106,Furniture,415.04,SUP0065,Inactive
+PROD0107,Product 107,Electronics,10894.73,SUP0063,Inactive
+PROD0108,Product 108,Accessories,17711.99,SUP0082,Inactive
+PROD0109,Product 109,Furniture,15436.22,SUP0023,Inactive
+PROD0110,Product 110,Accessories,20660.79,SUP0060,Inactive
+PROD0111,Product 111,Office Supplies,20785.2,SUP0042,Active
+PROD0112,Product 112,Accessories,6172.2,SUP0036,Inactive
+PROD0113,Product 113,Accessories,8476.28,SUP0073,Inactive
+PROD0114,Product 114,Office Supplies,12239.99,SUP0042,Inactive
+PROD0115,Product 115,Furniture,7063.5,SUP0034,Inactive
+PROD0116,Product 116,Electronics,12964.02,SUP0072,Active
+PROD0117,Product 117,Office Supplies,18029.86,SUP0011,Inactive
+PROD0118,Product 118,Office Supplies,17296.17,SUP0072,Inactive
+PROD0119,Product 119,Electronics,2417.03,SUP0058,Active
+PROD0120,Product 120,Office Supplies,7724.53,SUP0052,Inactive
+PROD0121,Product 121,Furniture,10695.04,SUP0061,Inactive
+PROD0122,Product 122,Accessories,6845.82,SUP0046,Inactive
+PROD0123,Product 123,Electronics,18059.98,SUP0030,Inactive
+PROD0124,Product 124,Office Supplies,4869.37,SUP0016,Inactive
+PROD0125,Product 125,Furniture,24514.71,SUP0036,Active
+PROD0126,Product 126,Office Supplies,9085.94,SUP0038,Inactive
+PROD0127,Product 127,Office Supplies,6930.35,SUP0002,Active
+PROD0128,Product 128,Furniture,17465.69,SUP0071,Active
+PROD0129,Product 129,Accessories,2654.43,SUP0082,Active
+PROD0130,Product 130,Furniture,11787.98,SUP0074,Inactive
+PROD0131,Product 131,Office Supplies,24140.89,SUP0044,Inactive
+PROD0132,Product 132,Electronics,20570.68,SUP0062,Inactive
+PROD0133,Product 133,Electronics,14467.83,SUP0063,Active
+PROD0134,Product 134,Office Supplies,20297.44,SUP0020,Inactive
+PROD0135,Product 135,Office Supplies,3049.44,SUP0011,Inactive
+PROD0136,Product 136,Office Supplies,19414.77,SUP0078,Inactive
+PROD0137,Product 137,Accessories,7504.09,SUP0058,Inactive
+PROD0138,Product 138,Electronics,15279.81,SUP0040,Active
+PROD0139,Product 139,Office Supplies,15675.32,SUP0098,Inactive
+PROD0140,Product 140,Electronics,4010.72,SUP0085,Active
+PROD0141,Product 141,Electronics,3997.66,SUP0071,Inactive
+PROD0142,Product 142,Accessories,7352.36,SUP0058,Active
+PROD0143,Product 143,Furniture,17604.39,SUP0037,Inactive
+PROD0144,Product 144,Office Supplies,23105.39,SUP0010,Active
+PROD0145,Product 145,Electronics,13659.6,SUP0055,Active
+PROD0146,Product 146,Office Supplies,1878.1,SUP0035,Active
+PROD0147,Product 147,Furniture,11034.92,SUP0040,Inactive
+PROD0148,Product 148,Furniture,17523.37,SUP0089,Inactive
+PROD0149,Product 149,Accessories,11000.2,SUP0065,Active
+PROD0150,Product 150,Furniture,15132.47,SUP0056,Active
+PROD0151,Product 151,Office Supplies,24051.59,SUP0012,Active
+PROD0152,Product 152,Furniture,14448.55,SUP0098,Active
+PROD0153,Product 153,Accessories,22910.21,SUP0061,Active
+PROD0154,Product 154,Accessories,15906.14,SUP0075,Inactive
+PROD0155,Product 155,Accessories,8764.23,SUP0012,Inactive
+PROD0156,Product 156,Electronics,21457.55,SUP0042,Inactive
+PROD0157,Product 157,Accessories,7276.62,SUP0053,Inactive
+PROD0158,Product 158,Electronics,11425.17,SUP0098,Inactive
+PROD0159,Product 159,Furniture,2986.45,SUP0033,Inactive
+PROD0160,Product 160,Electronics,16475.74,SUP0066,Inactive
+PROD0161,Product 161,Electronics,4770.81,SUP0053,Inactive
+PROD0162,Product 162,Accessories,15672.68,SUP0080,Active
+PROD0163,Product 163,Furniture,13775.57,SUP0027,Inactive
+PROD0164,Product 164,Accessories,3123.51,SUP0057,Active
+PROD0165,Product 165,Office Supplies,7837.68,SUP0091,Active
+PROD0166,Product 166,Accessories,2420.91,SUP0071,Active
+PROD0167,Product 167,Electronics,16227.97,SUP0060,Active
+PROD0168,Product 168,Furniture,12770.91,SUP0064,Inactive
+PROD0169,Product 169,Accessories,24508.09,SUP0054,Active
+PROD0170,Product 170,Office Supplies,9651.29,SUP0059,Active
+PROD0171,Product 171,Furniture,19339.61,SUP0009,Inactive
+PROD0172,Product 172,Furniture,20531.68,SUP0044,Inactive
+PROD0173,Product 173,Furniture,20953.15,SUP0093,Inactive
+PROD0174,Product 174,Accessories,13510.66,SUP0020,Inactive
+PROD0175,Product 175,Accessories,11438.08,SUP0043,Inactive
+PROD0176,Product 176,Office Supplies,14337.76,SUP0025,Active
+PROD0177,Product 177,Accessories,1186.82,SUP0100,Inactive
+PROD0178,Product 178,Accessories,9713.36,SUP0091,Active
+PROD0179,Product 179,Electronics,3243.53,SUP0064,Inactive
+PROD0180,Product 180,Accessories,2582.82,SUP0013,Inactive
+PROD0181,Product 181,Office Supplies,10308.47,SUP0002,Active
+PROD0182,Product 182,Accessories,19559.98,SUP0010,Inactive
+PROD0183,Product 183,Accessories,16280.93,SUP0044,Inactive
+PROD0184,Product 184,Accessories,23858.08,SUP0087,Inactive
+PROD0185,Product 185,Electronics,15474.74,SUP0070,Active
+PROD0186,Product 186,Furniture,24935.91,SUP0081,Active
+PROD0187,Product 187,Electronics,19033.21,SUP0056,Active
+PROD0188,Product 188,Office Supplies,17380.63,SUP0057,Active
+PROD0189,Product 189,Furniture,19923.97,SUP0006,Inactive
+PROD0190,Product 190,Furniture,10824.1,SUP0046,Active
+PROD0191,Product 191,Accessories,14191.61,SUP0068,Active
+PROD0192,Product 192,Office Supplies,2066.31,SUP0022,Inactive
+PROD0193,Product 193,Office Supplies,12491.91,SUP0080,Active
+PROD0194,Product 194,Accessories,15983.83,SUP0030,Inactive
+PROD0195,Product 195,Electronics,22482.82,SUP0033,Inactive
+PROD0196,Product 196,Office Supplies,1939.16,SUP0037,Inactive
+PROD0197,Product 197,Furniture,16009.57,SUP0076,Inactive
+PROD0198,Product 198,Furniture,11475.21,SUP0089,Inactive
+PROD0199,Product 199,Accessories,21348.05,SUP0026,Active
+PROD0200,Product 200,Accessories,14340.88,SUP0031,Inactive
